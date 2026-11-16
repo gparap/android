@@ -10,10 +10,6 @@ View on Amazon Appstore:
 ------------------------
 https://www.amazon.com/gp/product/B0D7TW47NN
 
-View on Huawei AppGallery:
---------------------------
-https://appgallery.huawei.com/app/C112905005
-
 Releases:
 ---------
 version 1.0
