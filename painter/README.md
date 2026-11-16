@@ -11,9 +11,9 @@ View on Amazon.com:
 --------------------
 https://www.amazon.com/gp/product/B09RKCGJSH
 
-View on Huawei AppGallery:
---------------------------
-https://appgallery.huawei.com/app/C109368993
+View on Uptodown:
+-----------------
+https://gparap-apps-painter-utd.en.uptodown.com/android
 
 Releases:
 ---------
