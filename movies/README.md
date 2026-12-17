@@ -18,6 +18,10 @@ View on Huawei AppGallery:
 --------------------------
 https://appgallery.huawei.com/app/C110786489
 
+View on Uptodown:
+-----------------
+https://movies-vintage.uptodown.com/android
+
 Releases:
 ---------
 version 2.0

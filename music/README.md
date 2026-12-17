@@ -18,6 +18,10 @@ View on Amazon Appstore:
 ------------------------
 https://www.amazon.com/gp/product/B0DQKQFDF3
 
+View on Huawei AppGallery:
+--------------------------
+https://appgallery.huawei.com/app/C118388593
+
 View on Uptodown:
 -----------------
 https://music-world.uptodown.com/android
